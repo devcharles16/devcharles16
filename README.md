@@ -17,9 +17,9 @@ JavaScript | TypeScript | React | Node.js | Firebase | Tailwind CSS |
 Playwright | WebdriverIO | Selenium | Postman | GitHub Actions | CI/CD
 
 ## 📂 Featured Projects
-- 🚗 [Vehicle Transport Quote App](https://github.com/devcharles16/vehicle-transport-app) — Full-stack app with quote forms, status tracking, and Firebase backend
-- 📊 [Test Automation Dashboard](https://github.com/devcharles16/test-automation-dashboard) — Real-time reporting with Playwright + React
-- 🌤 [Weather Dashboard](https://github.com/devcharles16/weather-dashboard) — API integration + responsive UI
+- 🚗 [Vehicle Transport Quote App](https://github.com/devcharles16/roadamerica) — Full-stack app with quote forms, status tracking, and Firebase backend
+- 📊 [Test Automation Dashboard](https://github.com/devcharles16/qa-dasboard)) — Real-time reporting with Playwright + React
+- 🌤 [Weather Dashboard](https://github.com/devcharles16/weather-app) — API integration + responsive UI
 
 ## 📊 GitHub Stats
 ![Devone's GitHub stats](https://github-readme-stats.vercel.app/api?username=devcharles16&show_icons=true&theme=radical)
